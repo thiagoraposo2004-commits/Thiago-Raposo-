@@ -20,8 +20,8 @@ Todas as imagens utilizadas e seus tamanhos responsivos estão incluídos. Nenhu
 
 ## Prévia do link
 
-A capa para compartilhamento é a imagem fornecida pelo proprietário do site: `capa-portfolio-thiago.jpg` (1600 × 747 px). O HTML aponta para `https://thiagoportfolio.com.br/capa-portfolio-thiago.jpg?v=1`.
+A capa para compartilhamento é a imagem fornecida pelo proprietário do site: `capa-portfolio-thiago-v2.jpg` (1600 × 747 px). O HTML aponta para `https://thiagoportfolio.com.br/capa-portfolio-thiago-v2.jpg`.
 
-A descrição curta (máximo de seis palavras) usada no link é: “Portfólio de design, branding e estratégia.” A prévia é declarada no HTML inicial e não depende de JavaScript. Alguns aplicativos podem manter uma prévia antiga em cache. A exibição imediata não pode ser garantida pelo código.
+A descrição curta (máximo de seis palavras) usada no link é: “Meu jeito de ver e criar.” A prévia é declarada no HTML inicial e não depende de JavaScript. Alguns aplicativos podem manter uma prévia antiga em cache. A exibição imediata não pode ser garantida pelo código.
 
-O título canônico e os metadados `og:url` agora usam `https://thiagoportfolio.com.br/`. Ao copiar os arquivos ao repositório, mantenha intacto o arquivo `CNAME` que já está configurado no GitHub.
+O título canônico e os metadados `og:url` usam o endereço original `https://thiagoportfolio.com.br/`, sem parâmetro adicional. Ao copiar os arquivos ao repositório, mantenha intacto o arquivo `CNAME` que já está configurado no GitHub.
