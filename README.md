@@ -20,7 +20,8 @@ Todas as imagens utilizadas e seus tamanhos responsivos estão incluídos. Nenhu
 
 ## Prévia do link
 
-A capa é o print real do início do portfólio no desktop. O HTML indica a imagem no próprio GitHub:
-https://thiagoraposo2004-commits.github.io/Thiago-Raposo-Designer/previa-portfolio-desktop.jpg?v=3
+A capa para compartilhamento é a imagem fornecida pelo proprietário do site: `capa-portfolio-thiago.jpg` (1600 × 747 px). O HTML aponta para `https://thiagoportfolio.com.br/capa-portfolio-thiago.jpg?v=1`.
 
-A prévia é declarada no HTML inicial e não depende de JavaScript. Alguns aplicativos podem manter uma prévia antiga em cache. A exibição imediata não pode ser garantida pelo código.
+A descrição curta (máximo de seis palavras) usada no link é: “Portfólio de design, branding e estratégia.” A prévia é declarada no HTML inicial e não depende de JavaScript. Alguns aplicativos podem manter uma prévia antiga em cache. A exibição imediata não pode ser garantida pelo código.
+
+O título canônico e os metadados `og:url` agora usam `https://thiagoportfolio.com.br/`. Ao copiar os arquivos ao repositório, mantenha intacto o arquivo `CNAME` que já está configurado no GitHub.
